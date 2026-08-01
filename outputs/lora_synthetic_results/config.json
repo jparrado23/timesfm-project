@@ -1,0 +1,33 @@
+{
+  "model_id": "google/timesfm-2.5-200m-transformers",
+  "output_dir": "outputs/timesfm2_5-synthetic-lora",
+  "results_dir": "outputs/lora_synthetic_results",
+  "context_len": 512,
+  "horizon_len": 128,
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lora_dropout": 0.05,
+  "num_samples": 512,
+  "seed": 101,
+  "length": 2000,
+  "cutoffs": [
+    20,
+    50,
+    100,
+    200,
+    500,
+    1000,
+    1500
+  ],
+  "eval_only": false,
+  "experiment": {
+    "length": 2000,
+    "series_per_family": 4,
+    "test_member": 3,
+    "seed": 101
+  }
+}

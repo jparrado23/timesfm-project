@@ -1,0 +1,14 @@
+timesfm[torch]>=2.0.2
+torch>=2.2.0
+pandas>=2.2.0
+numpy>=1.26.0
+statsmodels>=0.14.2
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+jupyterlab>=4.2.0
+ipykernel>=6.29.0
+ipywidgets>=8.1.0
+transformers>=4.53.0
+accelerate>=0.33.0
+peft>=0.12.0
+safetensors>=0.4.3
